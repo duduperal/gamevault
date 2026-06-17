@@ -82,7 +82,7 @@ npm run preview
 
 ## Link do Repositório no GitHub
 
-> Adicionar o link do repositório aqui após o push.
+https://github.com/duduperal/gamevault
 
 ---
 
